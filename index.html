@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Personal Portfolio</title>
+</head>
+
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Hi, I'm Shreyas Shridhar Kulkarni</h1>
+            <p>Frontend Developer & UI/UX Designer passionate about creating beautiful and functional web experiences.
+            </p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="sections">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-content">
+                    <div>
+                        <p>Hello! I'm Shreyas Shridhar Kulkarni, a passionate frontend developer with 3 years of
+                            experience creating responsive and user-friendly websites. I specialize in HTML, CSS,
+                            JavaScript, and modern frameworks like React.
+
+                        </p>
+                        <p><h4>I love to Code </h4>
+                        </p>
+                            
+                        
+                        <a href="#contact" onclick="alrt()" class="btn">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">Shreyas Shridhar Kularni</div>
+            <nav>
+                <ul>
+                    <li><a href="#about"><b>About</b></a></li>
+                    <li><a href="#skills"><b>Skills</b></a></li>
+                    <li><a href="#projects"><b>Projects</b></a></li>
+                    <li><a href="#contact"><b>Contact</b></a></li>
+                    <li>
+                        <button onclick="modoChangeToNight()" class="night">
+                            Night Mode
+                        </button>                        
+                        <button onclick="modoChangeToDay()" class="day">
+                            Day Mode
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <section id="skills">
+        <div class="container">
+            <h2>My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card sk1">
+                    <h3>Frontend Development</h3>
+                    <p>HTML5, CSS3, JavaScript, React, Vue.js, Responsive Design</p>
+                </div>
+                <div class="skill-card sk1">
+                    <h3>UI/UX Design</h3>
+                    <p>Figma, Adobe XD, User Research, Wireframing, Prototyping</p>
+                </div>
+                <div class="skill-card sk1">
+                    <h3>Web Development</h3>
+                    <p>Node.js, Express, MongoDB, REST APIs, Git, Web Performance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>E-commerce Website</h3>
+                        <p>A fully responsive e-commerce platform with product filtering, cart functionality, and secure
+                            checkout.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Interactive data visualization dashboard with real-time metrics and customizable reporting.
+                        </p>
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>D3.js</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-content">
+                        <h3>Travel Blog</h3>
+                        <p>A visually stunning travel blog with location-based content and interactive maps.</p>
+                        <div class="project-tags">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>Google Maps API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <section>
+            <div class="contact">
+                <h2> &copy; Shreyas Shridhar Kulkarni</h2>
+                <h5>Ph. No: 8050145332</h5>
+            </div>
+        </section>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
